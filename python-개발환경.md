@@ -45,8 +45,7 @@ $ curl -L https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh 
 ```
 
 agnoster(https://gist.github.com/agnoster/3712874) 테마 설치
- - Ubuntu Mono Derivative Powerline Font를 다운로드 한다.
- - https://github.com/powerline/fonts/archive/master.zip
+ - [Ubuntu Mono Derivative Powerline Font](https://github.com/powerline/fonts/archive/master.zip)를 다운로드 한다.
  - 압축을 푼 후 `fonts-master\UbuntuMono` 폴더의 4개의 ttf 파일을 더블클릭하여 폰트에 추가한다.
  - iterm의 환경설정 profile에서 폰트 변경(Ubuntu Mono Derivative Powerline Font)
  - http://ethanschoonover.com/solarized 에 접속해서 최신 버전 다운로드
