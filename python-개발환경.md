@@ -42,10 +42,9 @@ $ chsh -s `which zsh`     #위 두 개의 명령을 하나로 줄일 수도 있�
 Oh My Zsh 설치
 ```
 $ curl -L https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh | sh
-
-이거 하다가 `“Agreeing to the Xcode/iOS license requires admin privileges, please re-run as root via sudo.”`
-요러한 에러가 난다면 Xcode를 실행 후 Agree 해주고 다시 시도해보면 잘 됨. ref)http://stackoverflow.com/questions/26197347/agreeing-to-the-xcode-ios-license-requires-admin-privileges-please-re-run-as-r
 ```
+이거 하다가 `“Agreeing to the Xcode/iOS license requires admin privileges, please re-run as root via sudo.”`
+이러한 에러가 난다면 Xcode를 실행 후 Agree 해주고 다시 시도해보면 잘 됨ref)http://stackoverflow.com/questions/26197347/agreeing-to-the-xcode-ios-license-requires-admin-privileges-please-re-run-as-r
 
 agnoster(https://gist.github.com/agnoster/3712874) 테마 설치
  - [Ubuntu Mono Derivative Powerline Font](https://github.com/powerline/fonts/archive/master.zip)를 다운로드 한다.
