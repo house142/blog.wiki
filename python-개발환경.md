@@ -40,7 +40,8 @@ $ chsh -s `which zsh`     #위 두 개의 명령을 하나로 줄일 수도 있�
 `/etc/shells`(sudo 필요)를 vi로 열어 /bin/zsh를 가장 위에 두고 쉘에 재 로그인 하면 zsh로 변경된다.
 
 Oh My Zsh 설치
-```$ curl -L https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh | sh
+```
+$ curl -L https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh | sh
 ```
 
 agnoster(https://gist.github.com/agnoster/3712874) 테마 설치
