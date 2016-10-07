@@ -55,8 +55,8 @@ agnoster(https://gist.github.com/agnoster/3712874) 테마 설치
  - `Solarized Dark.itermcolors` 파일을 실행시켜 테마 등록
  - 추가 후 나타나는 설명대로 iTerm2을 실행 시키고 아래 설정으로 이동
      iTerm > Preferences > Profiles > Colors > Load Presets > Solarized Dark 선택
- - ~/.zshrc 파일을 열어 `ZSH_THEME="agnoster"` 로 변경한다. (재시작해야 적용됨)
- - DEFAULT_USER=“$USER” 추가
+ - ~/.zshrc 파일을 열어 `ZSH_THEME="agnoster"` 로 변경한다.
+ - DEFAULT_USER=“$USER” 추가 (재시작해야 적용됨)
  
 >ref
 > - https://nolboo.kim/blog/2015/08/21/oh-my-zsh/
